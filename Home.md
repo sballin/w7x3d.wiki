@@ -1,1 +1,1 @@
-Welcome to the w7x3d wiki!
+Welcome to the w7x3d wiki! See the list of pages to the right.
