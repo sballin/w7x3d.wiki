@@ -30,7 +30,7 @@ In the __Object__ tab, you can change the __Name__ of an object to anything you 
 All these operations are available under the __W7-X__ tab in the sidebar. For anything here to work, unless you're directly on the W7-X network, you need to be using the [FortiClient VPN](https://wikis.ipp-hgw.mpg.de/W7X/images/f/fe/W7-X_remote_access_Jan_2019.pdf).
 
 ### 3D models
-Under the __Models__, the category picker lets you add
+Under the __Models__ tab, the category picker lets you add
 
 * __Assemblies__ from componentsDB for W7-X structures made up of many individual components
 * __Components__ from componentsDB including ones that are not part of assemblies
